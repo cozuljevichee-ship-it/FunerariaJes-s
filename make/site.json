@@ -1,0 +1,14 @@
+{
+  "title": "Funeraria Jesús Nazareno",
+  "icons": {
+    "icon": "/favicon-cruz.png"
+  },
+  "description": "This elegant web application showcases a funeral home with a full-screen background image, featuring a prominent logo and easy navigation for services and contact.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
